@@ -1,6 +1,9 @@
 # demo catalog
 ## Demo catalog
 
-1. **The quiet Hour** - a slow-burn mystery.
-2. **Paper Moons** - a small-town family drama.
-3. **Salt & Cedar** - a coastal adventure 
+| Title | Genre | Year |
+|---|---|---|
+| The Quiet Hour | Mystery | 2021 |
+| Paper Moons | Drama | 2019 |
+| Salt & Cedar | Adventure | 2023 |
+| Northbound | Thriller | 2024 |
